@@ -62,8 +62,14 @@ public class Modelo extends Persona {
     }
 
     @Override
-    protected void mostrarInformacion() {
-
+    public String mostrarInformacion() {
+        return "Nombre: " + nombre + "\n" +
+                "Identificación: " + identificacion + "\n" +
+                "Contacto: " + contacto + "\n" +
+                "Codigo de Modelo: " + codigoModelo + "\n" +
+                "Estatura: " + estatura + "\n" +
+                "Categoria: " + categoria + "\n" +
+                "Disponibilidad: " + disponibilidad;
     }
 
     /**

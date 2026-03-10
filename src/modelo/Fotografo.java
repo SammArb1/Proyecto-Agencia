@@ -45,8 +45,12 @@ public class Fotografo extends Persona {
     }
 
     @Override
-    protected void mostrarInformacion() {
-
+    public String mostrarInformacion() {
+        return "Nombre: " + nombre + "\n" +
+                "Identificación: " + identificacion + "\n" +
+                "Contacto: " + contacto + "\n" +
+                "Especialidad: " + especialidad + "\n" +
+                "Años de experiencia" + añosExperiencia + "\n";
     }
 
     /**

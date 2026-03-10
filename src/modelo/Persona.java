@@ -38,5 +38,5 @@ public abstract class Persona {
         this.contacto = contacto;
     }
 
-    protected abstract void mostrarInformacion();
+    protected abstract String mostrarInformacion();
 }
